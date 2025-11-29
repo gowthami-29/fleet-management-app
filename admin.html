@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="dashboard" class="hidden">
+        <div class="navbar">
+            <div class="top-row">
+                <div>
+                    <span class="logo"> Fleet admin</span>
+                    <span class="small">manage vehicles</span>
+                </div>
+            </div>
+            <button id="logout">logout</button>
+        </div>
+    </div>
+    <div style="margin-top: 12px" class="filters">
+        <label>Category:
+            <select id="filtercategory">
+                <option value="all">All</option>
+                <option value="auto">Auto</option>
+                <option value="car">Car</option>
+                <option value="truck">Truck</option>
+                <option value="bus">Bus</option>
+            </select>
+        </label>
+<label>Availability:
+    <select  id="filterAvailability">
+        <option value="all">All</option>
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+    </select>
+</label>
+    </div>
+    <div class="layout">
+        <aside class="siderbar">
+            <h3>ADD FLEET</h3>
+            <label>Reg No of Vehicle</label>
+            <input id="regNo" type="text" placeholder="abc-13">
+            <label>Category</label>
+            <select id="category">
+                <option value="Auto">Auto</option>
+                <option value="car">Car</option>
+                <option value="truck">Truck</option>
+                <option value="bus">Bus</option>
+            </select>
+            <label>Driver Name</label>
+            <input type="text" id="drivername" placeholder="full name">
+            <label>Availability</label>
+            <select id="availability">
+                <option value="available">Available</option>
+                <option value="unavailable">Unavailable</option>
+            </select>
+            <button id="seedbtn">ADD DEMO VEHICLES</button>
+            <p class="small">Demo vehicles appear at the top</p>
+        </aside>
+        <main class="main-content">
+            <h2>
+                Fleet Cards
+            </h2>
+            <div id="cardscontainer" class="class-grid" aria-live="polite">hn </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEET-MANAGEMENT-APP</title>
+</head>
+<style>
+    *{
+        padding: 26px;
+
+    }
+    as.hover{
+        color: blue;
+    }
+</style>
+<body>
+    <div id="loginscreen">
+        <div class="card login-card">
+    <label>USER:</label>
+    <input type="email" id="email"placeholder="enter email">
+    <br>
+    <br>
+    <label>PASSWORD</label>
+    <input type="password"id="password"placeholder="enter password">
+    <br>
+    <br>
+    <button id="as" onclick="loginbtn()">LOGIN</button>
+    </div>
+    </div>
+    
+</body>
+<script>
+   const loginscreen=document.getElementById('loginscreen');
+   const dashboard=document.getElementById('dashboard');
+   const  logoutgh=document.getElementById("logout");
+   const emaily=document.getElementById("email");
+   const passwordg=document.getElementById("password");
+   const regNo1=document.getElementById("regNo");
+   const category=document.getElementById("category");
+   const drivernamee=document.getElementById("drivername");
+   const availabilityr=document.getElementById("availability");
+   const seedbtnt=document.getElementById("seedbtn");
+   const cardscontainerh=document.getElementById("cardscontainer");
+   const filtercategory=document.getElementById("filtercategory");
+   const filterAvailability=document.getElementById("filterAvailability");
+   const Valid_email="admin@gmail.com";
+   const valid_pw="admin1234";
+   const storage_key="";
+   let vehicless=[]
+   function loginbtn(){
+    window.location.href="admin.html"
+   }
+   function saveto(){
+    try{
+        localStorage.setItem(storage_key,JSON.stringify(vehicless));
+    }
+    catch(e){
+        console.warn('cloud not load')
+    }
+   }
+</script>
+</html>
